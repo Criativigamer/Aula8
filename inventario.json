@@ -1,0 +1,14 @@
+[
+    {
+        "id": 0,
+        "nome": "Poção",
+        "categoria": "Consumivels",
+        "qtd": 5
+    },
+    {
+        "id": 1,
+        "nome": "Espada",
+        "categoria": "Arma",
+        "qtd": 1
+    }
+]
